@@ -104,5 +104,6 @@ The RecurSieve software is released under the [MIT License](https://github.com/A
 
 ## Citation
 
-RecurSieve: A Python Package to Detect Subtle Gene Expression Differences Across Single-Cell RNA-seq Comparisons Using Iterative Machine Learning <br>
-<i>bioRxiv link coming soon</i>
+RecurSieve: A Python Package to Detect Subtle Gene Expression Differences Across Single-Cell RNA-seq Comparisons Using Iterative Machine Learning<br>
+*Anushi Mittal, Gregor Chin, Connor Frankston, Lamya BenAmeur, Arpiar B Saunders, Kenny Pavan*<br>
+bioRxiv 2026.11.24.768193; doi: [https://doi.org/10.64898/2026.11.24.768193](https://doi.org/10.64898/2026.11.24.768193)
